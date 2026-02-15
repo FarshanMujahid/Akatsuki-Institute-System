@@ -1,0 +1,18 @@
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\bin\Debug\DiTEC Final Project!!!.exe.config
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\bin\Debug\DiTEC Final Project!!!.exe
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\bin\Debug\DiTEC Final Project!!!.pdb
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.csproj.AssemblyReference.cache
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.csproj.SuggestedBindingRedirects.cache
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form1.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form2.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Properties.Resources.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.csproj.GenerateResource.cache
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.csproj.CoreCompileInputs.cache
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.exe
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC Final Project!!!.pdb
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form3.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form4.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form5.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form6.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form7.resources
+C:\Users\FARSHAN MUJAHID\source\repos\DiTEC Final Project!!!\DiTEC Final Project!!!\obj\Debug\DiTEC_Final_Project___.Form8.resources
